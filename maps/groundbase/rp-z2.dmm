@@ -3546,11 +3546,11 @@
 "kF" = (
 /obj/effect/floor_decal/industrial/hatch/yellow,
 /obj/machinery/deployable/barrier,
-/obj/machinery/light{
-	dir = 4
-	},
 /obj/item/decoration/garland/new_year{
 	pixel_x = 32
+	},
+/obj/machinery/light{
+	dir = 4
 	},
 /turf/simulated/floor/tiled/dark,
 /area/groundbase/security/armory)
@@ -12932,6 +12932,9 @@
 /obj/effect/floor_decal/milspec/color/red/half{
 	dir = 8
 	},
+/obj/item/decoration/garland/new_year{
+	pixel_x = -32
+	},
 /turf/simulated/floor/tiled/dark,
 /area/groundbase/security/warden)
 "LG" = (
@@ -15772,6 +15775,9 @@
 /obj/item/weapon/tool/crowbar,
 /obj/effect/floor_decal/milspec/color/red/half,
 /obj/item/device/flashlight/lamp/fir_small,
+/obj/item/decoration/garland/new_year{
+	pixel_y = -32
+	},
 /turf/simulated/floor/tiled/dark,
 /area/groundbase/security/warden)
 "Tq" = (
