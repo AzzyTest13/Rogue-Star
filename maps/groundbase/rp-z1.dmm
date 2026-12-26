@@ -18570,9 +18570,6 @@
 /obj/item/device/denecrotizer/medical,
 /obj/item/bodybag/cryobag,
 /obj/item/bodybag/cryobag,
-/obj/item/decoration/garland/new_year{
-	pixel_x = 32
-	},
 /turf/simulated/floor/tiled/white,
 /area/groundbase/medical/equipment)
 "pat" = (
